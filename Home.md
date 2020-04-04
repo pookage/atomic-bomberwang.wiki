@@ -12,7 +12,7 @@ If you fancy contributing to the project, then:
     2. Send @pookage your username, and I'll add you as a collaborator to the project
     3. Visit https://github.com/pookage/atomic-bomberwang/invitations once you've been added a collaborator to accept the invitation
 3. Find the task you like and set yourself as the 'Asignee'
-4. Feel free to move your issue from 'to do' to 'in progress' and 'testing' either [on the board](https://github.com/pookage/atomic-bomberwang/projects/1) or in the issue itse.f
+4. Feel free to move your issue from `To Do` to `In Progress` and `Testing` either [on the board](https://github.com/pookage/atomic-bomberwang/projects/1) or in the issue itsef.
 
 
 
