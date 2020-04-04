@@ -4,7 +4,7 @@ Sooo, the wiki is going to be handy for:
 * gameplay tutorials 
 * a chronicle of our descent into madnesss
 
-If you fancy contributing to the project, then:
+**If you fancy contributing to the project**, then:
 
 1. Have a nose at [the outstanding tasks](https://github.com/pookage/atomic-bomberwang/issues).
 2. If there's anything you'd like to do, then:
