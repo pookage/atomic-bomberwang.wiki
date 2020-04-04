@@ -20,5 +20,5 @@ Whenever a new feature is being worked-on:
 3. Assign the PR to both @pookage and yourself
 4. Apply whichever labels applied to the original issue
 5. Apply the same Project and Milestone as the original issue
-6. At the start of the comment add `Closes #[issuseNo]`
+6. At the start of the comment add `Closes #[issueNo]`
 7. Summarise the feature(s) being added
